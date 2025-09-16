@@ -1,0 +1,18 @@
+// variáveis => são área da memória principal que guardam dados tempoárias
+// variáveis => permite a mudança de valor conforme o programa
+
+// exemplo: faça um programa para somar dois números
+
+function somar(){
+
+    let resposta = 0
+    let num1 = 2, num2 = 3
+
+    resposta = num1 + num2
+
+    console.log(`O resultado da soma é: ${resposta}`)
+}
+
+somar()
+
+

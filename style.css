@@ -1,0 +1,23 @@
+body{
+    background-color: blue;
+    text-align: center;
+    color: white;
+    font-size: 1.25rem;
+}
+
+button, input{
+    background-color: black;
+    color: white;
+    font-size: 1.25rem;
+    padding: 4px 8 px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#resultado{
+    color: white;
+    font-size: 1.25tem;
+    font-weight: bold;
+    text-align: center;
+}
